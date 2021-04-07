@@ -1,289 +1,294 @@
-Welcome to the confidant app;
 
-Important note:
-Please read the following terms carefully and confirm that you fully understand the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property, legal application and dispute resolution.
 
-If you have any objection to this statement or any terms of this agreement, please stop registering or using all services provided by confidant app.
+探影er 隐私协议
 
-1、 Acceptance, change and supplement of agreement
-1. If you check the option box before this Agreement and click "register", it will be deemed that you have signed this agreement, indicating that you voluntarily accept the constraints of all the terms of this agreement. This agreement will constitute a binding legal document between your "pleasant listening" platform (hereinafter referred to as "pleasant listening", including related parties). Whether you enter the simple book to browse the web page, publish any content on the pleasant listening, or use the simple book network services and data directly or indirectly in various ways (such as the API reference outside the station, etc.), it will be deemed that all the contents of this statement have been unconditionally accepted.
+重要提示：
+请您仔细阅读以下条款，并确认您已完全理解本协议之规定，尤其是免除及限制责任的条款、知识产权条款、法律适用及争议解决条款。
 
-2. The confidant has the right to modify this agreement. After the modification, the content of the modification will be announced by announcement or sending notice on the relevant page. Once the revised agreement is published, it will be effective in place of the original agreement. If you do not agree with the modification of this agreement, please stop visiting or using this website immediately or cancel the services you have obtained; if you choose to continue to visit or use this website, you will be deemed to have accepted the modification of this agreement.
+若您对本声明或本协议任何条款有异议，请停止注册或使用云泡漫展-app所提供的全部服务。
 
-3. The terms and conditions set out in this agreement signed do not fully cover all the rights and obligations between you and pleasant hearing. Therefore, other statements and rules published by Yuedong from time to time are regarded as supplementary agreements of this agreement, and are integral parts of this Agreement and have the same legal effect as this agreement.
+一、协议的接受、变更与补充
+1、勾选本协议前选项框并点击“注册”，将视为您签署了本协议，表明您自愿接受本协议全部条款的约束，本协议将构成您“悦动听”平台（以下统称“悦动听”，包括相关关联方）之间具有约束力的法律文件。无论您是进入简书浏览网页，还是在悦动听上发布任何内容，或者是直接或通过各类方式（如站外API引用等）间接使用简书网服务和数据的行为，都将被视作已无条件接受本声明所涉全部内容。
 
-4. If the terms of this Agreement are inconsistent with other terms of the pleasant listening platform, the contents of other terms shall prevail.
+2、知己有权利对本协议进行修改，协议修改后，悦动听将通过在相关页面公告或发送通知等方式公布修改的内容，修改后的协议一经公布即有效的代替原协议。如果您不同意本协议的修改，请立即停止访问或使用本网站或取消已经获得的服务；如果您选择继续访问或使用本网站，则视为您已接受本协议的修改。
 
-2、 Account password, registration, login
-1. Acquisition of account number
-(1) You confirm that before you start to register for pleasant listening, you have the civil capacity that is suitable for your behavior as stipulated by the laws of the people's Republic of China. If you do not have the civil capacity to suit your actions, you and your guardian shall bear all the consequences as a result of this in accordance with the law.
+3、签署的本协议所列明的条款，并不能完全涵盖您与悦动听之间所有的权利和义务。因此，悦动听不定期公布的其他声明、规则等均视为本协议之补充协议，为本协议不可分割的组成部分，与本协议具有同等法律效力。
 
-(2) After you have successfully registered, you will become a pleasant listening registered user. The user shall bear all responsibilities for the authenticity, legality and validity of the registration information in the pleasant hearing. You can create and modify nicknames by yourself, but the name and use of user names and nicknames shall comply with relevant laws and regulations and comply with the network ethics, and shall not fake others or malicious registration to make people misidentify; do not use the name of others to publish any information; do not use the registered account to lead to other users' misidentification; the user name and nickname shall not contain any insult, slander, obscenity or violence Words that infringe on the legitimate rights and interests of others or violate public order and good customs. If you violate the above-mentioned provisions, the brief book has the right to restrict or refuse to use the account at any time, or even cancel the account.
-(3) Management of user name
-1) Please do not register and use nicknames with the real names, words, numbers, art names, pen names, titles, etc. of Party and state leaders or other celebrities (if you are indeed yourself, relevant evidence shall be submitted and approved before use can be used);
-2) Please do not register and use nicknames with the names of national organizations or other organizations (if it is, relevant evidence shall be submitted and approved before use);
-3) Do not register and use the same and similar user name or nickname as other users;
-4) Do not register and use uncivilized and unhealthy user names and nicknames;
-5) Do not register and use user names and nicknames that are prone to ambiguity, misunderstanding or various strange symbols.
-6) If the user swindles the registration of the account name with false information, or the registration information such as the account head image and profile has illegal and bad information, the brief book will be suspended or cancelled.
-
-2. Please keep the user account and password you filled in when you register properly. Do not inform others of the account password. The legal consequences caused by the account number or password leakage caused by the user shall be the responsibility of the user. At the same time, the user shall also bear all consequences and legal responsibilities for all activities and events logged in with this account.
-
-3. If your account or password is missing, you can retrieve the password according to the relevant steps through the registration information. If you find that the account has been used unauthorized or there are other security vulnerabilities, you should inform the brief immediately.
-
-3、 User profile
-1. Protection of personal information
-(1) Protecting the user's personal information and personal privacy is one of the basic principles of simple books.
-
-(2) You need to fill in some necessary information during the process of registering your account or using the pleasant listening service. If there are special provisions in national laws and regulations, you may also need to fill in the real identity information. If you fill in incomplete information, you may not be able to register your account or may be restricted in the use of the profile service.
-
-(3) We will do everything possible to take appropriate technical means to ensure that you can access, update and correct your registration information or other personal information provided when using our services, but for security and identity identification (such as retrieving password service), you may not be able to modify the initial registration information and other authentication information provided at the time of registration.
+4、如本协议与悦动听平台其它协议条款不一致，以其它协议条款内容为准。
 
-(4) The company will establish a perfect management system with various security technologies and procedures to protect your personal information from unauthorized access, use or disclosure.
-
-(5) Without your consent, the profile will not disclose your personal information to any company, organization or individual other than the profile, except as otherwise provided by laws and regulations.
-
-(6) Pleasant listening attaches great importance to the protection of minors' personal information. If the minors (especially under 10 years old) want to use the services provided by the brief book, they must be agreed by their parents (guardians).
-(7) Pleasant listening will fully protect the user's personal privacy information through technical means and strengthen internal management, and ensure that it is not disclosed to the public or provided to third parties or provide user registration information and the non-public content and information stored on the simple book platform, server or database when using the network service, except for the following cases:
-1) Obtain the authorization of the user in advance;
-2) According to the relevant laws and regulations;
-3) According to the requirements of the relevant government departments and judicial organs;
-4) In order to protect the interests of the public;
-5) In order to protect the legal rights and interests of the brief book.
-
-2. Collection of personal information
-When providing services, pleasant listening may collect, store and use the following information related to you. If you do not provide relevant information, you may not be able to register as our users or enjoy some of the services we provide, or you may not be able to achieve the desired results of the services.
-(1) Information you provide
-
-Personal information you provide to us when registering an account or using pleasant services, including but not limited to the real name, certificate information, telephone number, address, email, etc;
-The shared information you provide to others through pleasant services and the information you store when you use our services.
-(2) What we got from you
-When you use the pleasant listening service, we may collect the following information: when using the simple book service, the system may automatically collect technical information through cookies, web beans or other means, including:
-1) Device or software information, including but not limited to configuration information provided by your mobile device, web browser or other programs for accessing our services, your IP address, location information, version and device identification code used for device storage and mobile devices;
-2) Information searched or browsed when using our service, including but not limited to articles you have browsed, keywords of search, and other information and content details you browse or require to provide when using our service;
-3) Information about mobile apps and other software you have used, and information about the mobile applications and software you used.
-
-3. Use of personal information
-(1) The information we may gather in the process of providing services to you may be used for the following purposes:
-1) Provide you with services;
-2) When we provide services, it is used for authentication, customer service, security prevention, fraud monitoring, archiving and backup purposes, to ensure the security of the products and services we provide to you;
-3) Help us design new services and improve our existing services;
-4) To make us more aware of how you access and use our services, so as to respond to your personalized needs, such as personalized help services and instructions, or respond to you and other users in other aspects;
-5) Software certification or management software upgrade;
-6) Let you participate in the investigation of our products and services.
-
-(2) In order to give you a better experience and to improve our services, we may use it for other services by collecting information through a service or providing non personal privacy information to third parties, subject to relevant laws and regulations. For example, the information collected when you use one of our services may be used to provide you with specific content or to show you information about your non universal push.
-
-4. Privacy policy
-We attach great importance to your personal information protection, and have launched and updated the privacy policy based on the latest regulatory requirements
-
-3. User level classification table
-
-Classification of grades condition requirements permission scope
-1. Visitors are not required to register. They can only browse, and they can not post articles, comment messages, use other services such as reward, paid reading, points and so on
-2. Registered users can browse, post articles, comment, reward, or apply for other value-added services such as pay serial / paid reading
-4. Opening of specific authority
-When users open specific functions or permissions of the simple book platform (including but not limited to paid reading, paid serial loading, points mall, etc.), the simple book may sign specific sub agreements with you according to the specific conditions of your login account number and the policy and regulations of the current brief book. If you have different sub agreement content, you may not be able to use relevant services or functions.
-
-Please refer to Annex I of this main agreement for the agreement on the use of reward services
-
-5. Provide services as they are
-You understand and agree that the services of the brief book are provided in accordance with the current situation that the existing technology and conditions can achieve. The brief book will make every effort to provide you with services to ensure the consistency and security of the services; however, it is not possible to foresee and prevent laws, technologies and other risks at any time, including but not limited to the service interruption, data loss and other losses and wind caused by force majeure, virus, Trojan horse, hacker attack, system instability, third party service defects, government behavior and other reasons Insurance.
-
-6. Equipment
-(1) You should understand that your use of the service in the brochure requires you to prepare terminal equipment (such as computers, modems, etc.) related to the relevant services and bear the costs (such as telephone charges, Internet access fees, etc.).
-(2) You understand and agree that you will consume your terminal devices and bandwidth resources when using this service.
-
-7. Advertising
-(1) You agree that the profile can send you advertising, promotion or promotional information (including commercial and non-commercial information) by a third party advertiser, either on its own or by a third party advertiser, in a manner and scope that may be changed without special notice to you.
-(2) In accordance with the provisions of law, the brief book shall perform the relevant obligations to the third party advertisers. You shall judge the authenticity of the advertising information and be responsible for your judgment. Except as expressly provided by law, you shall not be liable for any loss or damage caused by the transactions conducted according to the advertising information or the contents provided by the aforesaid advertisers.
-(3) You agree that you should carefully judge the authenticity and reliability of the advertising information in the brief service, and you shall be responsible for the transactions in accordance with the advertising information, except as expressly provided by law.
-(4) You agree that all services or functions charged to you will not exempt you from accepting the advertisement provided in the brochure. As this is the effective consideration for all users to provide comprehensive services, you will be deemed to understand and accept the rules when you read this agreement.
-
-5、 Intellectual property declaration
-As a content creation and sharing platform, simple book has always encouraged users to actively create, share knowledge and spread culture. We respect and encourage the content created by users. We recognize the importance of protecting intellectual property rights to the survival and development of simple books, and commit to making the protection of intellectual property as one of the basic principles of the operation of simple books. Based on this basic principle, you should agree that:
-
-1. all original contents published by users in the brief book shall be owned by the user himself unless otherwise agreed.
-2. in the network services provided by the simplified book, the trademarks, logos, layout design, layout methods, text, pictures, graphics, animation, audio and video, etc. included in the brief book are protected by copyright law, trademark law and other laws. Without the written consent of the relevant obligee (including the brief book and / or other rights), no one shall directly or indirectly publish the above contents on any platform Use, rewrite or reissue for publication or use, or be used for any other business purpose.
-3. all products, technologies and all procedures in the brief book platform shall be owned by the simplified book. Any use of the products, technologies and all procedures in the simplified book platform shall not be deemed to have authorized you by the brief book. Your reasonable use of the content of the brief book platform must meet the following conditions:
-
-(1) You are not allowed to use the content of the profile platform for commercial purposes;
-(2) You may not declare to the outside world that you have any intellectual property rights on the content of the brief book platform;
-(3) When your reasonable use behavior involves other subjects other than you, you must clearly inform them when using them.
-
-For the free content published on the summary platform, you agree to grant the permanent and free use license of the works in the world, which can not be revoked and exclusive, including but not limited to the copyright rights such as copy right, adaptation right, distribution right, exhibition right, broadcasting right, information network communication right, assembly right and so on. According to the license, the book will have the right to display and promote the platform of its own company or through the third party platform or the simplified book, or to redistribute it through related platforms, including WeChat public No., headline, book platform, etc., which are not limited to the official platform of the short book platform and the official account of the book, and the three party channels, etc.).
-For your free serial works, the simple book has the priority of obtaining exclusive authorization. When any third party talks with you on any matter such as the publication, distribution, sale, adaptation of derivative works, etc., the free serial works, you shall inform the brief at the first time and agree that the brief can obtain your exclusive authorization in the same conditions.
-For the content you upload or publish in the brief book, you shall guarantee that you are the copyright owner or have obtained legal authorization, and the content will not infringe the legitimate rights and interests of other third parties. If a third party raises any objection to copyright, the brief book has the right to verify with you according to the specific situation, make independent judgment, and take technical means to delete, shield or disconnect the link. You should cooperate. You shall be responsible for all legal liabilities for any loss to the brief or any third party.
-The brief book provides users with the option of "all rights reserved, reprint prohibited". Unless authorized by the original author, and email the brief (email: help@jianshu.com ）, it is not allowed to reprint the content marked with "no reprint", otherwise, it shall be deemed as infringement.
-If any third party infringes your rights, you agree to authorize the profile or its designated agent to give notice, warning, complaint, administrative enforcement, litigation, or negotiation settlement to the third party on behalf of you or you, and you agree to participate in joint rights protection as the profile considers necessary.
-The brief book has the right but is not obliged to review the contents you issued, and has the right to deal with the content suspected of infringement according to the relevant evidence, in combination with the tort liability law, the protection of the right to information network communication and other laws and regulations and the community guiding principles of the brief book.
-If there are special provisions on each functional plate in the brief book platform, special provisions shall be applied in priority.
-6、 Illegal act
-1. You must abide by laws and regulations when using the service, do not use the service to engage in illegal and illegal acts, or use the simple book service to make, upload, copy, publish, disseminate or reprint the following contents, including but not limited to:
-(1) Opposing the basic principles set forth in the constitution;
-(2) Endangering national security, disclosing state secrets, subverting state power and destroying national unity;
-(3) Damaging the honor and interests of the state;
-(4) Incite national hatred or national discrimination and undermine national unity;
-(5) Destroying the state religious policy and promoting cult and feudal superstition;
-(6) Spreading rumors, disturbing social order and destroying social stability;
-(7) Spreading obscene, pornographic, gambling, violence, murder, terror or abetting crime;
-(8) Insulting or slandering others and infringing on the legitimate rights and interests of others;
-(9) Information containing other contents prohibited by laws and administrative regulations.
-2. If you violate this article, the relevant state organ or institution may bring a lawsuit, fine or take other sanctions against you and ask for assistance from the brief. If the contract is damaged by the third party, you shall compensate according to law, and the brief book shall not bear any liability.
-
-3. If the brief report finds or receives information reported by others that you have issued violates the provisions of this article, the brief book has the right to make independent judgment and take technical means to delete, shield or disconnect the link. At the same time, the brief book has the right to take measures including but not limited to suspension or termination of services, restriction, freezing or termination of account usage, and legal liability investigation, depending on the nature of the user's behavior.
-
-4. If you violate the provisions of this article and cause any third party damage, you shall bear the responsibility independently; if the brief book suffers losses, you shall also compensate for the losses.
-
-5. Breach of this article shall be deemed as your serious breach of contract. The contract may terminate the service to you, terminate the service agreement and legal relationship between the two parties, and shall not refund the fees (if any) paid by you. If it is not enough to compensate for the loss of the brief, the brief book can also be recourse to you through other legal means.
-
-7、 Complaint handling
-1. The book of short book attaches great importance to the balance between free expression and legitimate rights, and it is the legal obligation of the community to delete illegal information according to the law.
-2. The brief book accepts the infringement reports of infringement of the legitimate rights and interests of enterprises or individuals in the community, including but not limited to personal privacy, rumors and slander, and commercial infringement.
-(1) personal privacy: personal details are directly related to identity information in the release content, such as personal name, home address, ID number, work unit, private telephone, etc.
-(2) Slander and slander: direct abuse, insult, fictional injury, malicious slander, etc. of the name and surname (including natural persons and enterprises) in the content of the publication;
-(3) Commercial infringement: divulging business secrets of enterprises and other contents that cannot be discussed publicly according to confidentiality agreement.
-3. If an individual or unit finds that there is a violation of their legal rights and interests in the brief, please contact the brief (email: help@jianshu.com ）。 In order to ensure that the problems can be handled in a timely and effective manner, please submit authentic and effective, complete and clear materials, otherwise, they will not be accepted. Please use the following format (including the serial number of each clause):
-(1) The obligee has the trademark right, copyright and / or other ownership certificate that can exercise the rights according to law for the suspected infringement content; if the whistleblower is not the obligee, the reporter shall provide the written authorization certificate for reporting on behalf of the enterprise.
-(2) Fully and clearly describe the contents of the infringer's legal rights and interests, provide the specific page address of the suspected infringement content in the brief book, and indicate which contents of the suspected infringement content infringe the legal rights and interests of the obligee listed above;
-(3) The specific contact information of the obligee, including the name, ID card or passport copy (for natural person), copy of the registration certificate of the unit (to the unit), communication address, telephone number, fax and email;
-(4) Add the following statement on the authenticity of the report content in the infringement report:
-1) I am the legal right holder of the reported content;
-2) The contents of the report published in the brief book community infringe my corresponding legal rights and interests;
-3) If the content of this infringement report is not completely true, I will bear all legal liabilities arising therefrom.
-
-4. Process flow
-(1) You agree that the summary book has the right to make independent judgment on whether the complaint information belongs to the platform supervision scope, and not all application slips must be accepted. The complaint accepted by the brief letter will be processed and replied within seven working days after receiving the report email. During processing, no phone, mail or other inquiry services are provided.
-(2) There is a phenomenon that the simple book has been deleted or processed, but Baidu, Google and other search engines can still search. Because Baidu, Google and other search engines have their own cache, such problems are not authorized and can not be processed, so the relevant application will not be accepted.
-(3) This is the only official infringement complaint channel in Jianshu community, and no other means to deal with the business is provided. The legal disputes caused by the commercial behaviors of users in the brief book shall be handled by both parties themselves, and have nothing to do with the brief book.
-
-8、 Force majeure and exemption
-1. You understand and agree that in the process of using the brief book service, you may encounter such risk factors as force majeure, which will cause the service provided by the brief book to be interrupted. Force majeure refers to the objective events that can not be foreseen, overcome and unavoidable and have a significant impact on one party or both parties, including but not limited to natural disasters such as flood, earthquake, epidemic and storm of plague, and social events such as war, unrest, government behavior, etc. In case of the above situation, the brief book will try to cooperate with the relevant units at the first time to repair it in time, but the loss caused by this will be exempted from liability within the scope permitted by law.
-
-2. To the extent permitted by law, the brief shall not be liable for the interruption or obstruction of services caused by:
-(1) Be damaged by computer virus, Trojan horse or other malicious program or hacker attack;
-(2) The user or the computer software, system, hardware and communication lines of the book have failed;
-(3) Improper operation of the user;
-(4) Users use the simple book service through the way of non simple book authorization;
-(5) Other circumstances beyond the control or reasonable foresight of the simplified book.
-
-3. You understand and agree that in the process of using the simple book service, you may encounter risks caused by network information or other user behaviors. The simplified book shall not be responsible for the authenticity, applicability and legality of any information not published in the simplified book, nor shall it be liable for any damage caused to you by the infringement. These risks include, but are not limited to:
-(1) Information from others anonymity or falsehood containing threatening, libel, offensive or illegal content;
-(2) Any psychological, physical injury and financial loss caused or likely to be caused by misleading, cheating or other causes or possible results from the use of the services under this Agreement;
-(3) Other risks caused by network information or user behavior.
-
-4. You understand and agree that the services provided by the brief are not designed for certain specific purposes (including but not limited to nuclear facilities, military purposes, medical facilities, transportation and communication and other important fields). If the above operations fail due to software or service, the brief shall not be liable for personal injury, property loss and environmental damage caused by the failure of the above operations.
-
-5. The brief letter shall be entitled to deal with the illegal content in accordance with the agreement, which shall not constitute the obligation or commitment of the brief, and the brief letter shall not guarantee the timely discovery of the illegal act or corresponding treatment.
-
-6. In no case should you trust borrowing, asking for passwords or other network information involving property. If property operation is involved, please verify the identity of the other party first, and please pay attention to the brief book or other departments' warning on preventing fraud crime.
-
-7. The contents published by users in the brief book only show their personal positions and opinions, and do not represent the positions or opinions of the brief book. As the publisher of the content, the user shall be responsible for the published content. In case of any dispute arising from the published content, the publisher of the content shall bear all legal and joint liabilities; as a reader, the user shall distinguish the articles and other contents they see and bear all the consequences of the operation according to the contents. The brief book shall not bear any legal and joint liability.
-
-9、 The effectiveness and modification of the agreement
-1. Your access to the profile and the use of the services of the brief are deemed to have read this Agreement and are bound by this agreement.
-2. The brief is entitled to modify the terms of this agreement if necessary, and you can refer to the latest version of the terms of the agreement on the relevant service page.
-3. If you continue to use the services provided by the brief after the terms of this Agreement are changed, you will be deemed to have accepted the modified agreement. If you do not accept the amended agreement, you should exit the profile and stop using the services provided by the profile.
-
-10、 Suspension and termination of services
-1. The brief book may change the content of the service provided from time to time, or may interrupt, suspend or terminate the service.
-2. The brief is entitled to terminate or interrupt the services provided to you without notice in any of the following circumstances:
-(1) You should submit true information according to the law, and the personal data you provide are untrue, inconsistent with the information at the time of registration and fail to provide reasonable proof;
-(2) You are suspected of violating relevant laws and regulations;
-(3) According to the law or the requirements of the competent department;
-(4) For safety reasons or other necessary circumstances;
-(5) Other circumstances as expressly agreed in this agreement.
-
-11、 Application of law and dispute resolution
-1. This agreement is signed in Xuhui District, Shanghai, people's Republic of China.
-2. The mainland law of the people's Republic of China shall apply to the formation, effectiveness, performance, interpretation and dispute resolution of this Agreement (for the purpose of this contract only, excluding Hong Kong, Taiwan and Macao).
-3. If any dispute or dispute between you and the brief letter occurs, it shall be settled through friendly negotiation first; if the negotiation fails, you agree to submit the dispute or dispute to the people's court where this agreement is signed for jurisdiction.
-4. The headings of all terms of this Agreement are for convenience of reading, and have no actual meaning in itself, and cannot be used as the basis for the interpretation of the meaning of this agreement.
-5. The provisions of this Agreement shall be invalid or unenforceable for any reason, and the rest shall remain valid and binding on both parties.
-
-12、 Use by minors
-1. If the user is under 18 years old, it is a minor, and shall read this Agreement and use the brief book service under the supervision and guidance of the guardian.
-
-2. Minors are not deeply involved in the world, easily confused by network illusions, and curious, lack of the ability to deal with emergencies, and are easily used by other people with ulterior intentions and lack of self-protection ability. Therefore, minors should pay attention to the following matters when using the service, improve their safety awareness and strengthen self-protection:
-(1) Recognize the difference between the Internet world and the real world, avoid being addicted to the network and affect daily learning life;
-(2) When filling in personal data, strengthen personal protection awareness to avoid harassment of personal life by bad elements;
-(3) Under the guidance of guardian or teacher, learn to use the network correctly;
-(4) Avoid strangers meeting or participating in the activities of friendship at will, so as to avoid the opportunity of illegal members and endanger their own security;
-(5) Before using the relevant payment services provided by the slips, the guardian shall obtain the consent of the guardian and obtain such payment services with the lawful own property.
-
-3. Guardians and schools should guide minors in using the simple book service. Parents should pay attention to their children's growth, pay attention to communication with their children, guide their children to pay attention to the safety problems on the Internet, and prevent them from getting caught up.
-
-13、 Others
-1. The brief document will formulate other sub agreements according to platform function differentiation or other needs. If the sub agreement is inconsistent with this agreement, the sub agreement terms shall prevail; for matters not covered by the sub agreement, this Agreement shall prevail.
-2. If you have any opinions or suggestions on this agreement or the service, please contact customer service in the brief, and we will give you the necessary help.
-
-Annex I: agreement on the use of the reward function of the simple book platform
-
-1、 User instructions
-1. The simple book platform (hereinafter referred to as "platform" includes the simple book Web page end, simple book app and other mobile device terminals) is a product of Shanghai Baiji Information Technology Co., Ltd.
-2. The platform provides platform user services based on the Internet in accordance with the provisions of this agreement, various and the operating rules issued from time to time.
-3. Users shall abide by local laws and regulations and respect local morality and customs in the process of using the services provided by the platform. If the user acts in violation of local laws and regulations or moral customs, it shall be responsible for this.
-4. Users have the obligation to avoid involving the platform in political and public events due to the use of the services provided by the platform.
-
-2、 Introduction to reward service
-1. The user shall understand and agree that the reward service is provided by the brief book platform to the registered user, and allows the registered user to voluntarily grant the money to other registered users for the content of the articles issued by other platforms to show the encouraged function. It is referred to as "this function" or "appreciation function".
-2. User of appreciation function of the simple book platform: refers to the individual user who has been registered effectively and uses the appreciation function of the simple book platform, which is referred to as "you" or "appreciate the user".
-3. Reward income: refers to the appreciated user income after deducting the service fee paid by the third party and the technical service cost of the corresponding channel after deducting the amount of the donation from users of the simple book platform. You must declare the reward income according to law.
-4. This function is to provide technical support and payment and settlement channels for users to voluntarily donate money for the content of articles issued by other registered users to show the encouraged behaviors. Whether the user of the brief book is donating or not is at its own discretion, but it cannot be withdrawn after the donation, which is not allowed by legal circumstances or relevant regulations; as a neutral platform providing information release function, the brief book provides technical support for the smooth realization of this function.
-
-3、 Rights and obligations of users
-1. You should ensure that the articles published by using the appreciation function are created by you and you have the right to publish, or obtain the legal, effective and complete authorization of the original obligee to allow you to publish and obtain the benefits.
-2. If the article you publish is authorized by others, you should consult with the original right personnel before using the appreciation function, how to allocate the appreciation income, etc. Jane won't and will not be able to intervene in the dispute settlement between you and the authorizer.
-3. You voluntarily use this function, and the brief book does not promise any commitment to the attention, reading volume, and final income after you use this function.
-4. Whether the user of the brief book gives you the article donation and the amount of the donation money issued by the appreciation function is at its own discretion and at its own discretion. You should respect the independent choice of wechat users, and shall not force, threaten or induce users in any way, nor in any way sarcasm, insult, slander or discriminate against users who have not been given.
-5. You should use this function on the premise of legal compliance, and shall not use this function for the purpose of violating laws, regulations, policies, public order, public morality or interfering with the normal operation of wechat public platform and infringing the legitimate rights and interests of other users or third parties.
-6. Your use of the appreciation feature to publish an article should be in line with the purpose of the simple book development and the provision of this feature. The following circumstances should not be used to appreciate the article:
-7. This function is used in articles for the purpose of raising funds, such as but not limited to public welfare fund-raising, crowdfunding, begging, or religious raising and donation;
-8. Gambling or drawing a prize with this function;
-9. Selling goods (any physical or virtual goods) using this function;
-10. To induce the user to appreciate by providing value-added services;
-11. Other situations that do not meet the purpose of the function development of the simplified book.
-4、 On the rights and obligations of the bamboo slips
-1. In order to ensure the security of the business, Jianshu has the right to use technical means to audit your articles published by using the appreciation function, so as to ensure that there is no plagiarism, plagiarism or other risks in the articles. However, the above-mentioned review does not mean that the brief book recognizes or guarantees the legality of your successfully published articles, and does not reduce your guarantee responsibility for the legality of the articles. All responsibilities and consequences arising therefrom shall still be borne by you alone.
-
-2. In order to ensure that there is no risk of plagiarism in the articles, the brief has the right to require you to provide relevant rights supporting documents, authorization documents, certificates of rights issued by relevant institutions, etc., and you should cooperate.
-
-3、 In case of the following circumstances, the brief has the right: immediately suspend, suspend, stop or permanently refuse your use of this function, and deal with you and your published articles in accordance with relevant agreements and rules; suspend the settlement of appreciation income to your collection account; at the same time, the brief has the right to deduct the remaining amount of appreciation income that has not been settled as liquidated damages or damages without compensation If the remaining amount is not enough to offset the liquidated damages or damages, the brief has the right to continue to recover from you:
-(1) Your behavior is in violation of the relevant provisions of the user's code of conduct in this Agreement;
-(2) The articles you published have been illegally investigated by the administrative and judicial organs or complained by a third party and have not yet been solved;
-(3) You use this function for illegal purposes;
-(4) You provide or transfer this function or any document, picture, technical interface involved in this function to any other third party, or use the function, information, content or service provided by the brief to engage in any business activities other than this Agreement;
-
-4. You inform any other third party of the unpublished information of the brief without the prior written consent of the brief;
-
-5. Using other payment instruments or payment systems for the purpose of evading the supervision of brief documents or other purposes;
-
-6. A confidant has the right to inquire, freeze or deduct your funds and accounts according to the requirements of competent authorities including but not limited to public security organs, procuratorial organs, courts, customs, tax authorities and the people's Bank of China.
-
-5、 Illegal treatment
-1. If a confidant discovers or receives a report or complaint from others about the user's violation of this agreement, the brief has the right to delete or block the relevant content at any time without notice, and punish the user according to the circumstances, including but not limited to warning, restricting or prohibiting the use of part or all of the functions, suspending or terminating the service, freezing or withholding the relevant funds, etc.
-
-2. Confidant has the right to punish the behaviors violating relevant laws and regulations or the provisions of this agreement according to reasonable judgment, take appropriate legal actions against any user who violates the law and regulations, keep relevant information according to laws and regulations and report to relevant departments, etc., and the user shall bear all legal responsibilities arising therefrom.
-
-3. Any claim, demand or loss claimed by a third party due to your violation of this agreement or relevant agreements and rules shall be borne by you independently; if you suffer from any loss, you shall also compensate for it.
-
-6、 Validity and termination
-1. This Agreement shall remain in force except for the termination of this agreement.
-
-2. Circumstances of termination:
-(1) If you inform Jianshu in writing that you do not accept this agreement or modify it, Jianshu has the right to terminate the provision of this function to you at any time.
-(2) If you are unable to continue to use this function due to force majeure or the function cannot be provided by Jianshu, Jianshu has the right to terminate the agreement at any time.
-(3) If other termination conditions stipulated in this agreement occur or are realized, the brief has the right to terminate the provision of this function to you at any time.
-(4) Due to your violation of this agreement, Jianshu has the right to directly and unilaterally suspend or terminate the provision of this function if you subsequently use this function directly or indirectly, or register in the name of others.
-(5) During the effective period of the agreement, if there are new relevant documents issued by national laws, regulations, relevant national departments and telecom operators or the policy environment changes, resulting in fundamental changes in the signing and performance basis of this agreement.
-
-3. If this agreement or this function is terminated for any reason, the profile may retain or delete all the data in your account or the data stored in the profile server due to the use of this function, including any data that you have not completed before the termination of the service.
-
-4. If this agreement or this function is terminated for any reason, you should handle the backup of data and other information and the processing of related matters with your users.
-
-7、 Others
-1. Once you register or use any service under these terms, you shall be deemed to have read and agreed to be bound by these terms and the above. The brief has the right to unilaterally modify this clause or the above content when necessary. If you continue to use this function after the relevant content is changed, it is deemed that you have accepted the modified relevant content. If you don't accept the modified content, you should stop using the relevant functions.
-2. This article is signed in Shanghai, the people's Republic of China.
-3. The establishment, effectiveness, performance, interpretation and dispute settlement of this article shall be governed by the laws of the mainland of the people's Republic of China.
-If there is any dispute between you and your confidant, it should be settled through friendly negotiation first; if the negotiation is unsuccessful, both parties agree to submit the dispute to the people's court with jurisdiction in the place where this article is signed for settlement;
-If you have any questions, please contact us at: ndangvanhiepdvh7998@gmail.com .
+二、帐号密码与注册、登录
+1、帐号的取得
+(1)您确认，在您开始注册悦动听前，已经具备中华人民共和国法律规定的与您行为相适应的民事行为能力。若您不具备前述与您行为相适应的民事行为能力，则您及您的监护人应依照法律规定承担因此而导致的一切后果。
+
+(2)您注册成功后，即成为悦动听注册用户，用户须对在悦动听的注册信息的真实性、合法性、有效性承担全部责任。您可自行创建、修改昵称，但用户名和昵称的命名及使用应遵守相关法律法规并符合网络道德，不得冒充他人或恶意注册使人误认；不得利用他人的名义发布任何信息；不得恶意使用注册帐号导致其他用户误认；用户名和昵称中不能含有任何侮辱、诽谤、淫秽或暴力等侵害他人合法权益或违反公序良俗的词语。如您违反前述规定，简书有权随时限制或拒绝您使用该账号，甚至注销该账号。
+(3)用户名的管理
+1)请勿以党和国家领导人或其他名人的真实姓名、字、号、艺名、笔名、头衔等注册和使用昵称（如确为本人，需要提交相关证据并通过审核方可允许使用）；
+2)请勿以国家组织机构或其他组织机构的名称等注册和使用昵称（如确为该机构，需要提交相关证据并通过审核方可允许使用）；
+3)请勿注册和使用与其他网友相同、相仿的用户名或昵称；
+4)请勿注册和使用不文明、不健康的用户名和昵称；
+5)请勿注册和使用易产生歧义、引起他人误解或带有各种奇形怪状符号的用户名和昵称。
+6)用户以虚假信息骗取账号名称注册，或账号头像、简介等注册信息存在违法和不良信息的，简书将暂停或注销。
+
+2、请您妥善保管您注册时填写的用户帐号和密码，不要将帐号密码告知他人，因用户原因导致帐号或密码泄露而造成的法律后果由用户负责。同时，用户还应当对以此帐号登录进行的所有活动和事件承担全部后果与法律责任。
+
+3、若您的帐号或密码遗失，可以通过注册信息按照相关步骤找回密码，若您发现账号遭到未授权的使用或存在其他安全漏洞的情况，应立即告知简书。
+
+三、用户个人信息
+1、个人信息的保护
+(1)保护用户个人信息及个人隐私是简书的基本原则之一。
+
+(2)您在注册帐号或使用悦动听服务的过程中，需要填写一些必要的信息。若国家法律法规有特殊规定的，您可能还需要填写真实的身份信息。若您填写的信息不完整，可能无法注册帐户，或在使用简书服务过程中受到限制。
+
+(3)我们将尽一切可能采取适当的技术手段，保证您可以访问、更新和更正自己的注册信息或使用我们的服务时提供的其他个人信息，但出于安全性和身份识别（如找回密码服务）的考虑，您可能无法修改注册时提供的初始注册信息及其他验证信息。
+
+(4)悦动听将运用各种安全技术和程序建立完善的管理制度来保护您的个人信息，以免遭受未经授权的访问、使用或披露。
+
+(5)未经您的同意，简书不会向简书以外的任何公司、组织和个人披露您的个人信息，但法律法规另有规定的除外。
+
+(6)悦动听非常重视对未成年人个人信息的保护，若未成年人（尤其是十岁以下）希望得以使用简书提供的服务，必须得到父母（监护人）的同意。
+
+(7)悦动听将通过技术手段、强化内部管理等办法充分保护用户的个人隐私信息，保证不对外公开或向第三方披露或提供用户注册资料及用户在使用网络服务时存储在简书平台、服务器或数据库的非公开内容和信息，但下列情况除外：
+1) 事先获得用户的授权；
+2) 根据有关的法律法规要求；
+3) 按照相关政府主管部门和司法机关的要求；
+4) 为维护社会公众的利益；
+5) 为维护简书的合法权益。
+
+2、个人信息的收集
+悦动听在提供服务时，可能会收集、储存和使用下列与您有关的信息。如果您不提供相关信息，可能无法注册成为我们的用户或无法享受我们提供的某些服务，或者无法达到相关服务拟达到的效果。
+(1) 您提供的信息
+
+您在注册帐户或使用悦动听的服务时，向我们提供的相关个人信息，包括但不限于真实姓名、证件信息、电话号码、地址、电子邮件等；
+您通过悦动听的服务向其他方提供的共享信息，以及您使用我们的服务时所储存的信息。
+(2)我们获取的您的信息
+您使用悦动听服务时我们可能收集如下信息：使用简书服务时，系统可能通过cookies、web beacon或其他方式自动采集的技术信息，包括：
+1) 设备或软件信息，包括但不限于您的移动设备、网页浏览器或用于接入我们服务的其他程序所提供的配置信息、您的IP地址、位置信息、设备存储和移动设备所用的版本和设备识别码；
+2) 在使用我们服务时搜索或浏览的信息，包括但不限于您浏览过的文章、搜索的关键词，以及您在使用我们服务时浏览或要求提供的其他信息和内容详情；
+3) 有关您曾使用的移动应用（APP）和其他软件的信息，以及您曾经使用该等移动应用和软件的信息。
+
+3、个人信息的使用
+(1)我们可能将在向您提供服务的过程之中所收集的信息用作下列用途：
+1) 向您提供服务；
+2) 在我们提供服务时，用于身份验证、客户服务、安全防范、诈骗监测、存档和备份用途，确保我们向您提供的产品和服务的安全性；
+3) 帮助我们设计新服务，改善我们现有服务；
+4) 使我们更加了解您如何接入和使用我们的服务，从而针对性地回应您的个性化需求，例如个性化的帮助服务和指示，或对您和其他用户作出其他方面的回应；
+5) 软件认证或管理软件升级；
+6) 让您参与有关我们产品和服务的调查。
+
+(2)为了让您有更好的体验，也为了改善我们的服务，在符合相关法律法规的前提下，我们可能将通过某一项服务收集信息或向第三方提供用户的非个人隐私信息的方式，用于我们的其他服务。例如，在您使用我们的一项服务时所收集的信息，可能会用于向您提供特定内容，或向您展示与您相关的、非普遍推送的信息。
+
+4、隐私政策
+我们非常重视您的个人信息保护，依据最新的监管要求上线并更新了简书《隐私政策》
+
+3、用户等级分类表
+
+等级分类	条件要求	权限范围
+1	游客	无需注册	仅可浏览，不能发表文章、留言评论、不能使用打赏、付费阅读、积分等其他服务
+2	注册用户	注册	可浏览，发表文章、留言评论、打赏、或者申请开通付费连载/付费阅读等其他增值服务
+4、具体权限的开通
+用户开通简书平台具体功能或权限时（包括但不限付费阅读、付费连载、积分商城等，），简书可能将根据您登录帐号的具体情况以及届时的简书政策、规定，与您签订具体子协议，若您对不同意子协议内容，可能无法使用相关服务或功能。
+
+打赏服务使用协议见本主协议附件一
+
+5、按现状提供服务
+您理解并同意，简书的服务是按照现有技术和条件所能达到的现状提供的。简书会尽最大努力向您提供服务，确保服务的连贯性和安全性；但不能随时预见和防范法律、技术以及其他风险，包括但不限于不可抗力、病毒、木马、黑客攻击、系统不稳定、第三方服务瑕疵、政府行为等原因可能导致的服务中断、数据丢失以及其他的损失和风险。
+
+6、设备
+(1) 您应当理解，您使用简书的服务需自行准备与相关服务有关的终端设备（如电脑、调制解调器等装置），并承担所需的费用（如电话费、上网费等费用）。
+(2) 您理解并同意，您使用本服务时会耗用您的终端设备和带宽等资源。
+
+7、广告
+(1) 您同意简书可以在提供服务的过程中自行或由第三方广告商向您发送广告、推广或宣传信息（包括商业与非商业信息），其方式和范围可不经向您特别通知而变更。
+(2) 简书依照法律的规定对第三方广告商履行相关义务，您应当自行判断广告信息的真实性并为自己的判断行为负责，除法律明确规定外，您因依该广告信息进行的交易或前述广告商提供的内容而遭受的损失或损害，简书不承担责任。
+(3) 您同意，对简书服务中出现的广告信息，您应审慎判断其真实性和可靠性，除法律明确规定外，您应对依该广告信息进行的交易负责。
+(4) 您同意，所有对您收取费用的服务或功能，均不能免除您接受简书所提供的广告。因为这是简书为所有用户提供综合服务的有效对价，您阅读本协议即视为对该规则的理解和接受。
+
+五、知识产权声明
+简书作为一个内容创作与分享平台，一直鼓励用户的积极创作、共享知识、传播文化，我们尊重和鼓励用户创作的内容，认识到保护知识产权对简书生存与发展的重要性，承诺将保护知识产权作为简书运营的基本原则之一。基于该项基本原则，您应当同意：
+
+1.用户在简书上发表的全部原创内容，除另有约定外，著作权归用户本人所有。
+2.简书提供的网络服务中，包含的商标、标识、版面设计、排版方式、文本、图片、图形、动画、音频、视频等均受著作权法、商标法及其它法律保护，未经相关权利人（含简书及／或其他权利人）书面同意，任何人不得将上述内容在任何平台被直接或间接发布、使用、出于发布或使用目的的改写或再发行，或被用于其他任何商业目的。
+3.简书平台内的所有产品、技术及全部程序，其知识产权均归属简书所有，您的任何使用行为，均不视为简书向您作出了任何授权。您对简书平台之内容的合理使用行为，必须符合以下条件：
+
+(1) 您不得基于商业目的使用简书平台的内容；
+(2) 您不得对外宣称您对简书平台内容享有任何知识产权；
+(3) 当您的合理使用行为涉及除您以外的其他主体时，您在使用时必须明确告知该等主体。
+
+对于您在简书平台发布的免费内容，您同意授予简书该等作品在全球范围内的永久免费，不可撤销的、非独家的使用许可，包括但不限于：复制权、改编权、发行权、展览权、广播权、信息网络传播权、汇编权等各项著作财产权利。根据该许可，简书将有权自行或通过第三方平台或简书同集团公司旗下平台展示、推广，或通过相关平台（包括但不限于简书平台及简书官方运营的微信公众号、头条号、简书合作平台等第三方渠道等）转载分发，或以法律不禁止的其他方式使用前述内容。
+对于您的免费连载作品，简书享有优先获得独家授权的权利。当任何第三方与您就免费连载作品的出版发行、销售、改编衍生作品等在内的任何事宜进行洽谈时，您应当第一时间告知简书，并同意简书在同等条件下可以优先取得您的独家授权。
+对于您在简书上传或发表的内容，您应保证您系著作权人或已取得合法授权，并且该内容不会侵犯其他第三方的合法权益。如果第三方提出关于著作权的异议，简书有权根据具体情况向您核实，进行独立判断，并采取技术手段予以删除、屏蔽或断开链接，您应当配合。给简书或任何第三方造成损失的，您应负责全部法律责任。
+简书为用户提供「保留所有权利，禁止转载」的选项。除非获得原作者的单独授权，并邮件通知简书（邮箱：help@jianshu.com），不得转载标注了「禁止转载」的内容，否则均视为侵权。
+如果任何第三方侵犯了您相关的权利，您同意授权简书或其指定的代理人代表简书自身或您对该第三方发出通知、警告、投诉、发起行政执法、诉讼程序，或谈判和解，并且您同意在简书认为必要的情况下参与共同维权。
+简书有权但无义务对您发布的内容进行审核，有权根据相关证据结合《侵权责任法》、《信息网络传播权保护条例》等法律法规及简书社区指导原则对涉嫌侵权的内容进行处理。
+简书平台内各功能板块存在特殊规定的，优先适用特殊规定。
+六、违法行为
+1、 您在使用本服务时须遵守法律法规，不得利用本服务从事违法违规行为，以及不得利用简书服务制作、上载、复制、发布、传播或者转载如下内容，包括但不限于：
+(1) 反对宪法所确定的基本原则的；
+(2) 危害国家安全，泄露国家秘密，颠覆国家政权，破坏国家统一的；
+(3) 损害国家荣誉和利益的；
+(4) 煽动民族仇恨、民族歧视，破坏民族团结的；
+(5) 破坏国家宗教政策，宣扬邪教和封建迷信的；
+(6) 散布谣言，扰乱社会秩序，破坏社会稳定的；
+(7) 散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；
+(8) 侮辱或者诽谤他人，侵害他人合法权益的；
+(9) 含有法律、行政法规禁止的其他内容的信息。
+
+2、 如果您违反了本条约定，相关国家机关或机构可能会对您提起诉讼、罚款或采取其他制裁措施，并要求简书给予协助。造成简书或第三方损害的，您应依法予以赔偿，简书不承担任何责任。
+
+3、 如果简书发现或收到他人举报您发布的信息违反本条约定，简书有权进行独立判断并采取技术手段予以删除、屏蔽或断开链接。同时，简书有权视用户的行为性质，采取包括但不限于暂停或终止服务，限制、冻结或终止账号使用，追究法律责任等措施。
+
+4、 您违反本条约定，导致任何第三方损害的，您应当独立承担责任；简书因此遭受损失的，您也应当一并赔偿。
+
+5、 违反本条约定，视为您的严重违约，简书可以中止对您的服务，解除双方间的服务协议和法律关系，且无需退还您所支付的费用（如有），视为您支付简书的违约金，如不足以弥补简书的损失的，简书还可通过其他法律途径向您追索。
+
+七、投诉处理
+1、 简书高度重视自由表达和正当权利的平衡，依照法律规定删除违法信息是简书社区的法定义务。
+2、 简书受理社区内侵犯企业或个人合法权益的侵权举报，包括但不限于涉及个人隐私、造谣与诽谤、商业侵权。
+(1) 涉及个人隐私：发布内容中直接涉及身份信息，如个人姓名、家庭住址、身份证号码、工作单位、私人电话等详细个人隐私；
+(2) 造谣、诽谤：发布内容中指名道姓（包括自然人和企业）的直接谩骂、侮辱、虚构中伤、恶意诽谤等；
+(3) 商业侵权：泄露企业商业机密及其他根据保密协议不能公开讨论的内容。
+3、 如果个人或单位发现简书上存在侵犯自身合法权益的内容，请与简书取得联系（邮箱：help@jianshu.com）。为了保证问题能够及时有效地处理，请务必提交真实有效、完整清晰的材料，否则不予受理。请使用以下格式（包括各条款的序号）：
+(1) 权利人对涉嫌侵权内容拥有商标权、著作权和/或其他依法可以行使权利的权属证明；如果举报人非权利人，请举报人提供代表企业进行举报的书面授权证明。
+(2) 充分、明确地描述侵犯了权利人合法权益的内容，提供涉嫌侵权内容在简书上的具体页面地址，指明涉嫌侵权内容中的哪些内容侵犯了上述列明的权利人的合法权益；
+(3) 权利人具体的联络信息，包括姓名、身份证或护照复印件（对自然人）、单位登记证明复印件（对单位）、通信地址、电话号码、传真和电子邮件；
+(4) 在侵权举报中加入如下关于举报内容真实性的声明：
+1) 我本人为所举报内容的合法权利人；
+2) 我举报的发布在简书社区中的内容侵犯了本人相应的合法权益；
+3) 如果本侵权举报内容不完全属实，本人将承担由此产生的一切法律责任。
+
+4、 处理流程
+(1) 您认同，简书对于投诉信息是否属于平台监督范围有权独立做出判断，并非所有申请简书都必须受理。简书受理的投诉，将在自收到举报邮件七个工作日内处理完毕并给出回复。处理期间，不提供任何电话、邮件及其他方式的查询服务。
+(2) 出现简书已经删除或处理的内容，但是百度、谷歌等搜索引擎依然可以搜索到的现象，是因为百度、谷歌等搜索引擎自带缓存，此类问题简书无权也无法处理，因此相关申请不予受理。
+(3) 此为简书社区唯一的官方的侵权投诉渠道，暂不提供其他方式处理此业务。用户在简书中的商业行为引发的法律纠纷，由交易双方自行处理，与简书无关。
+
+八、 不可抗力与免责
+1、您理解并同意，在使用简书服务的过程中，可能会遇到不可抗力等风险因素，使简书提供的服务发生中断。不可抗力是指不能预见、不能克服并不能避免且对一方或双方造成重大影响的客观事件，包括但不限于自然灾害如洪水、地震、瘟疫流行和风暴等，以及社会事件如战争、动乱、政府行为等。出现上述情况时，简书将努力在第一时间与相关单位配合，及时进行修复，但是由此给您造成的损失，简书在法律允许的范围内免责。
+
+2、在法律允许的范围内，简书对以下情形导致的服务中断或受阻不承担责任：
+(1) 受到计算机病毒、木马或其他恶意程序、黑客攻击的破坏；
+(2) 用户或简书的电脑软件、系统、硬件和通信线路出现故障；
+(3) 用户操作不当；
+(4) 用户通过非简书授权的方式使用简书服务；
+(5) 其他简书无法控制或合理预见的情形。
+
+3、您理解并同意，在使用简书服务的过程中，可能会遇到网络信息或其他用户行为带来的风险，简书不对非简书发布的任何信息的真实性、适用性、合法性承担责任，也不对因侵权行为给您造成的损害负责。这些风险包括但不限于：
+(1) 来自他人匿名或冒名的含有威胁、诽谤、令人反感或非法内容的信息；
+(2) 因使用本协议项下的服务，遭受他人误导、欺骗或其他导致或可能导致的任何心理、生理上的伤害以及经济上的损失；
+(3) 其他因网络信息或用户行为引起的风险。
+
+4、您理解并同意，简书提供的服务并非为某些特定目的（包括但不限于核设施、军事用途、医疗设施、交通通讯等重要领域）而设计，如果因为软件或服务的原因导致上述操作失败而带来的人员伤亡、财产损失和环境破坏等，简书不承担法律责任。
+
+5、简书依据本协议约定获得处理违法违规内容的权利，该权利不构成简书的义务或承诺，简书不能保证及时发现违法行为或进行相应处理。
+
+6、在任何情况下，您不应轻信借款、索要密码或其他涉及财产的网络信息。涉及财产操作的，请一定先核实对方身份，并请经常留意简书或其他部门发布的有关防范诈骗犯罪的提示。
+
+7、用户在简书发表的内容仅表明其个人的立场和观点，并不代表简书的立场或观点。作为内容的发表者，用户需自行对所发表内容负责，因所发表内容引发的一切纠纷，由该内容的发表者承担全部法律及连带责任；作为读者，用户应当自行对所看到的文章等内容进行甄别，并承担依照该等内容操作所带来的一切后果。简书不承担任何法律及连带责任。
+
+九、协议的生效与修改
+1、 您进入简书并使用简书的服务即视为您已阅读本协议并接受本协议的约束。
+2、 简书有权在必要时修改本协议条款，您可以在相关服务页面查阅最新版本的协议条款。
+3、 本协议条款变更后，如果您继续使用简书提供的服务，即视为您已接受修改后的协议。如果您不接受修改后的协议，应当退出简书并停止使用简书提供的服务。
+
+十、 服务的中止与终止
+1、 简书可能会对提供的服务内容进行不定时的变更，也可能会中断、中止或终止服务。
+2、 如发生下列任何一种情形，简书有权不经通知而中断或终止向您提供的服务：
+(1) 根据法律规定您应提交真实信息，而您提供的个人资料不真实、或与注册时信息不一致又未能提供合理证明；
+(2) 您涉嫌违反相关法律法规规定；
+(3) 按照法律规定或主管部门的要求；
+(4) 出于安全的原因或其他必要的情形；
+(5) 本协议中明确约定的其他情形。
+
+十一、 法律适用与争议解决
+1、 本协议签订地为中华人民共和国上海市徐汇区。
+2、 本协议的成立、生效、履行、解释及纠纷解决，适用中华人民共和国大陆地区法律（仅为本合同之目的，不包括香港、台湾、澳门地区）。
+3、 若您和简书之间发生任何纠纷或争议，首先应友好协商解决；协商不成的，您同意将纠纷或争议提交本协议签订地人民法院管辖。
+4、 本协议所有条款的标题仅为阅读方便，本身并无实际涵义，不能作为本协议涵义解释的依据。
+5、 本协议条款无论因何种原因部分无效或不可执行，其余条款仍有效，对双方具有约束力。
+
+十二、 未成年人使用
+1、 若用户未满18周岁，则为未成年人，应在监护人监护、指导下阅读本协议和使用简书服务。
+
+2、 未成年人用户涉世未深，容易被网络虚象迷惑，且好奇心强，遇事缺乏随机应变的处理能力，很容易被别有用心的人利用而又缺乏自我保护能力。因此，未成年人用户在使用本服务时应注意以下事项，提高安全意识，加强自我保护：
+(1) 认清网络世界与现实世界的区别，避免沉迷于网络，影响日常的学习生活；
+(2) 填写个人资料时，加强个人保护意识，以免不良分子对个人生活造成骚扰；
+(3) 在监护人或老师的指导下，学习正确使用网络；
+(4) 避免陌生网友随意会面或参与联谊活动，以免不法分子有机可乘，危及自身安全；
+(5) 在使用简书提供的相关付费服务前，应当取得监护人同意，并使用合法的自有财产获得该等付费服务。
+
+3、 监护人、学校均应在未成年人使用简书服务时多做引导。特别是家长应关心子女的成长，注意与子女的沟通，指导子女上网应该注意的安全问题，防患于未然。
+
+十三、 其他
+1、 简书将根据平台功能区分或其他需要制订其他子协议，如子协议约定与本协议不一致，优先适用子协议条款；子协议未涉及的事宜，仍以本协议为准。
+2、 如果您对本协议或本服务有意见或建议，可与简书客服联系，我们会给予您必要的帮助。
+
+附件一：简书平台打赏功能使用协议
+
+一、 用户须知
+1、 简书平台（以下简称“平台”包括简书网页端、简书app及其他各移动设备终端等）为上海佰集信息科技有限公司旗下产品。
+2、 平台按照本协议规定、各项及其不定时发布的操作规则提供基于互联网的平台用户服务。
+3、 用户在使用平台所提供各项服务过程中应当遵守当地相关的法律法规，并尊重当地的道德和风俗习惯。如用户行为违反当地法律法规或道德风俗，应为此独立承担责任。
+4、 用户有义务避免因使用平台所提供各项服务而使平台卷入政治和公共事件。
+
+二、 打赏服务介绍
+1、 用户应理解并同意，打赏服务系简书平台向注册用户提供的，允许注册用户自愿就其他简书平台注册用户发布的文章内容赠与款项以示鼓励的功能。简称为“本功能”或者“赞赏功能”。
+2、 简书平台赞赏功能用户：指经有效注册，使用简书平台赞赏功能的个人用户，简称为“你”或者“赞赏用户”。
+3、 打赏所得：指简书平台用户赠与款项的金额扣除第三方支付服务费用、以及相应渠道技术服务成本后的赞赏用户所得, 你需自行依法对打赏所得进行税务申报。
+4、 本功能是简书作为网络服务提供者，为简书用户实现自愿就其他注册用户发布的文章内容赠与款项以示鼓励的行为提供相应技术支持和支付结算渠道的功能。简书用户是否赠与，由其自行决定，但赠与后非因法定情形或相关规定的允许不可撤回；简书作为提供信息发布功能的中立平台方，为本功能的顺利实现，提供技术支持。
+
+三、 用户的权利及义务
+1、 你应当保证使用赞赏功能发布的文章由你本人创作且你本人享有发表权，或者获得原权利人合法、有效、完整的授权允许你进行发布及获得收益。
+2、 如果你所发布的文章系他人授权，对于是否使用赞赏功能、赞赏所得如何分配等，你应与原权利人事前进行协商。简书不会也无法介入你与授权人之间的纠纷解决。
+3、 你自愿使用本功能，简书不对你使用本功能后的关注量、阅读量、最终所得等作任何承诺。
+4、 简书用户是否向你使用赞赏功能发布的文章赠与款项以及赠与款项的数额由其自主选择、自行决定。你应当尊重微信用户的自主选择权，不得以任何方式 强迫、威胁、诱导用户，不得以任何方式挖苦、讽刺、侮辱、诋毁或者歧视对待未进行赠与的用户。
+5、 你应当在合法合规的前提下使用本功能，不得将本功能用于违反法律法规、政策及违背公序良俗、社会公德或干扰微信公众平台正常运营和侵犯其他用户或第三方合法权益的目的。
+6、 你使用赞赏功能发布文章的行为应当符合简书开发本并且提供本功能的目的。以下情形不得对文章使用赞赏功能：
+7、 募捐，或类似资金筹集为目的的文章中使用本功能，包括但不限于公益筹款、众筹、乞讨，或者带有宗教色彩的募集、募捐等；
+8、 使用本功能进行赌博或抽奖的；
+9、 使用本功能售卖商品（任何实物或虚拟商品）的；
+10、 以提供增值服务利诱用户进行赞赏的；
+11、 其他不符合简书开发本功能目的的情形。
+
+四、 简书的权利及义务
+1、 为保障业务安全，简书有权采用技术手段审核你使用赞赏功能发布的文章，以确保文章本身不存在抄袭、剽窃或其他风险。但前述审核行为并不代表简书对你成功发布文章的合法性进行认可或担保，并不减轻你对文章合法性的保证责任，由此产生的一切责任和后果仍由你单独承担。
+
+2、 为确保文章不存在抄袭风险，简书有权要求你提供相关权利证明文件、授权文件、相关机构颁发的权利证书等，你应当配合。
+
+3、 如果发生以下情况，简书有权：立即暂停、中止、停止或永久拒绝你对本功能的使用，并按照相关协议、规则对你和你发布的文章做出处理；暂停结算赞赏所得至你的收款账户；同时，简书有权将尚未结算的赞赏所得剩余款项作为违约金或损害赔偿金予以扣除而不予返还，剩余款项不足以抵扣 违约金或损害赔偿金的，简书有权继续向你追偿：
+(1) 你的行为违反了本协议中对于用户行为规范的相关约定；
+(2) 你发布的文章受到行政司法机关违法调查或受到第三方的投诉，尚未解决；
+(3) 你以非法目的使用本功能；
+(4) 你将本功能或本功能涉及的任何文档、图片、技术接口提供或转让给其他任何第三方，或利用简书所提供的功能、信息、内容或服务从事本协议以外的任 何商业活动；
+
+4、 你未经简书事先书面同意，将获知的简书未公布的信息告知其他任何第三方；
+
+5、 为规避简书监督或者其他目的，使用其他支付工具或支付系统；
+
+6、 知己有权按照包括但不限于公安机关、检察机关、法院、海关、税务机关、中国人民银行等有权机关的要求对你的资金及账户进行查询、 冻结或划扣。
+
+五、 违规处理
+1、 如果知己发现或收到他人举报或投诉用户违反本协议约定的，简书有权不经通知随时对相关内容进行删除、屏蔽，并视行为情节对违规用户处以包括但不限于警告、限制或禁止使用部分或全部功能、服务暂停直至终止、冻结或划扣相关款项等处罚。
+
+2、 知己有权依合理判断对违反有关法律法规或本协议规定的行为进行处罚，对违法违规的任何用户采取适当的法律行动，并依据法律法规保 存有关信息向有关部门报告等，用户应独自承担由此而产生的一切法律责任。
+
+3、 因你违反本协议或相关协议、规则的规定，导致或产生第三方主张的任何索赔、要求或损失，你应当独立承担责任；简书因此遭受损失的，你也应当一并赔偿。
+
+六、 有效期及终止
+1、 除本协议约定终止之情形外，本协议将会一直有效。
+
+2、 终止的情形：
+(1) 如你书面通知简书不接受本协议或对其的修改，简书有权随时终止向你提供本功能。
+(2) 因不可抗力因素导致你无法继续使用本功能或简书无法提供本功能的，简书有权随时终止协议。
+(3) 本协议约定的其他终止条件发生或实现的，简书有权随时终止向你提供本功能。
+(4) 由于你违反本协议约定，简书依约终止向你提供本功能后，如你后续再直接或间接，或以他人名义注册使用本功能的，简书有权直接单方面暂停或终止提 供本功能。
+(5) 协议生效期间如遇国家法律、法规、国家相关部门及电信运营商有新相关文件出台或政策环境产生变化，致使本协议之签订、履行基础产生根本性变化的。
+
+3、 如本协议或本功能因为任何原因终止的，对于你的帐户中的全部数据或你因使用本功能而存储在简书服务器中的数据等任何信息，简书可将该等信息保留或删除，包括服务终止前你尚未完成的任何数据。
+
+4、 如本协议或本功能因为任何原因终止的，你应自行处理好关于数据等信息的备份以及与你的用户之间的相关事项的处理等。
+
+七、 其他
+1、 一经注册或使用本条款下任何服务，即视为你已阅读并同意接受本条款及上述内容的约束。简书有权在必要时单方修改本条款或上述内容，相关内容变更后，如果你继续使用本功能，即视为你已接受修改后的相关内容。如果你不接受修改后的相关内容，应当停止使用相关功能。
+2、 本条款签订地为中华人民共和国上海市。
+3、 本条款的成立、生效、履行、解释及纠纷解决，适用中华人民共和国大陆地区法律。
+若你和知己之间发生任何纠纷或争议，首先应友好协商解决；协商不成功的，双方均同意将纠纷或争议提交本条款签订地有管辖权的人民法院解决；
+您如果遇到任何问题，请联系我们邮箱：qlvtw411822@sina.cn
