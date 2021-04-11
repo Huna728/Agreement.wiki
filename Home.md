@@ -1,9 +1,9 @@
-Jo Slightly Drunk Privacy Agreement
+MoYing-App Privacy Agreement
 
 important hint:
 Please read the following terms carefully and confirm that you have fully understood the provisions of this agreement, especially the terms of exemption and limitation of liability, intellectual property terms, applicable law and dispute resolution terms.
 
-If you have any objections to this statement or any terms of this agreement, please stop registering or use all the services provided by Yunpao Manzhan-app. 1. Acceptance, change and supplement of the agreement
+If you have any objections to this statement or any terms of this agreement, please stop registering or use all the services provided by Yunpao MoYing-app. 1. Acceptance, change and supplement of the agreement
 1. Check the box before this agreement and click "Register", it will be deemed that you have signed this agreement, indicating that you voluntarily accept the constraints of all the terms of this agreement. This agreement will constitute your "Yuedongting" platform (hereinafter collectively referred to as "Yuedong "Listen", including the binding legal documents between related parties). Whether you enter Jianshu to browse the web, publish any content on Yuedongting, or use Jianshu.com services and data directly or indirectly through various methods (such as off-site API references, etc.), it will be regarded as Have unconditionally accepted all the contents of this statement.
 
 2. The confidant has the right to modify this agreement. After the agreement is modified, Yuedongting will announce the modified content through announcement or notification on the relevant page. The modified agreement will effectively replace the original agreement once it is published. If you do not agree to the modification of this agreement, please immediately stop accessing or using this website or cancel the services you have already obtained; if you choose to continue to access or use this website, it is deemed that you have accepted the modification of this agreement.
@@ -150,4 +150,4 @@ Seven, other
 2. The place where this clause was signed is Shanghai, the People's Republic of China.
 3. The establishment, effectiveness, performance, interpretation and dispute resolution of these terms shall be governed by the laws of the mainland of the People's Republic of China.
 If there is any dispute or dispute between you and your confidant, you should first settle it through friendly negotiation; if the negotiation is unsuccessful, both parties agree to submit the dispute or dispute to the people’s court with jurisdiction where these terms are signed for settlement;
-If you encounter any problems, please contact us by email: v66qymx69w@icloud.com
+If you encounter any problems, please contact us by email: a1vxdeerov@icloud.com
