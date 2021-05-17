@@ -1,4 +1,4 @@
-Welcome to 《V love time》 app;
+Welcome to 《Jo Drunk》 app;
 Love circle-App Privacy Agreement
 
 important hint:
